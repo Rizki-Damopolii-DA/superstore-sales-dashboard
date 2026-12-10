@@ -22,7 +22,7 @@ This interactive two-page dashboard analyzes Superstore retail sales, profitabil
 - The **Consumer** segment drives the largest share of revenue, accounting for **45.3%** of total sales.
 - Overall on-time delivery rate is **53.9%**, with **1.5K** delayed orders and an average shipping time of **3.9 days**.
 - **Standard Class** has the longest average processing time (~5.0–5.1 days across regions), while **First Class** accounts for the highest return rate share (**30.1%**).
-- 
+
 ## 🛠 Tools Used
 - Google Looker Studio
 
